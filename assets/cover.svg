@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 256" width="960" height="256" role="img" aria-labelledby="title desc">
+  <title id="title">Coding Lite：改一行，别改一屏。</title>
+  <desc id="desc">米白色封面上，一页代码只有一行亮绿色的改动。</desc>
+  <rect width="960" height="256" rx="12" fill="#f6f5ed"/>
+  <g fill="#18281d" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif">
+    <text x="53" y="50" font-family="Consolas,'Liberation Mono',monospace" font-size="14" font-weight="bold" letter-spacing="2.5">CODING LITE</text>
+    <text x="49" y="132" font-size="62" font-weight="bold">改一行，</text>
+    <text x="49" y="204" font-size="62" font-weight="bold">别改一屏。</text>
+  </g>
+  <g transform="translate(570 35) rotate(-3 140 92)">
+    <rect x="8" y="8" width="275" height="180" rx="5" fill="#e5e5d9"/>
+    <rect width="275" height="180" rx="5" fill="#fffef7" stroke="#34483a" stroke-width="2"/>
+    <path d="M24 29h90m-90 21h151m-135 21h75" fill="none" stroke="#c5c9bb" stroke-width="6" stroke-linecap="round"/>
+    <rect x="-15" y="85" width="302" height="33" rx="2" fill="#c5ed77"/>
+    <path d="M4 101.5h11m-5.5-5.5v11" fill="none" stroke="#233b29" stroke-width="2.5"/>
+    <path d="M40 101.5h112m12 0h36" fill="none" stroke="#233b29" stroke-width="6" stroke-linecap="round"/>
+    <path d="M40 134h100m-116 21h52" fill="none" stroke="#c5c9bb" stroke-width="6" stroke-linecap="round"/>
+  </g>
+</svg>
