@@ -1,10 +1,8 @@
-# Coding Lite
+# ![coding-lite](assets/cover.svg)
 
-![不到 100 KB 的中文编码 Skill。八门语言，写哪门读哪门。](assets/cover.svg)
+八门语言的中文编码规范，**合租不到 100 KB**。入口约 4 KB，规范全是 Markdown，不带运行脚本。
 
-给编码助手用的轻量中文规范。**整个仓库的文件加起来不到 100 KB，技能入口约 4 KB。** 规范都是 Markdown，不带运行脚本。
-
-写 Python，就读通用约定和 Python 分册。剩下七门不用来旁听。
+写 Python，只读通用约定和 Python 分册。隔壁 C++ 不会探头问：「这块内存谁来释放？」
 
 ## 安装
 

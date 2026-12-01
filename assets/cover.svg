@@ -1,15 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 228" width="960" height="228" role="img" aria-labelledby="title desc">
-  <title id="title">Coding Lite · 不到 100 KB</title>
-  <desc id="desc">八门语言按需查阅。八个方格中只有一个亮起。</desc>
-  <rect width="960" height="228" rx="12" fill="#f6f5ed"/>
-  <g fill="#18281d" font-family="'Microsoft YaHei','PingFang SC','Noto Sans CJK SC',sans-serif">
-    <text x="48" y="43" font-family="Consolas,monospace" font-weight="bold" font-size="16" letter-spacing="2">CODING LITE</text>
-    <text x="42" y="139" font-size="84" font-weight="bold">不到 100 KB</text>
-    <text x="49" y="190" font-size="28">八门语言，写哪门读哪门。</text>
-  </g>
-  <g stroke="#adb3a6" fill="none" stroke-width="2">
-    <rect x="741" y="74" width="30" height="30" rx="4" fill="#c5ed77" stroke="#273c2a"/>
-    <rect x="787" y="74" width="30" height="30" rx="4"/><rect x="833" y="74" width="30" height="30" rx="4"/><rect x="879" y="74" width="30" height="30" rx="4"/>
-    <rect x="741" y="120" width="30" height="30" rx="4"/><rect x="787" y="120" width="30" height="30" rx="4"/><rect x="833" y="120" width="30" height="30" rx="4"/><rect x="879" y="120" width="30" height="30" rx="4"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="224" viewBox="0 0 960 224" role="img" aria-labelledby="title">
+  <title id="title">coding-lite</title>
+  <rect width="960" height="224" fill="#fff"/>
+  <text x="480" y="130" text-anchor="middle" fill="#171717" font-family="'Cascadia Mono', Consolas, 'Liberation Mono', monospace" font-size="70" letter-spacing="-3">coding-lite</text>
 </svg>
